@@ -1,0 +1,47 @@
+VisionLink app - how to put this code into your Flutter project
+================================================================
+
+Your project folder is C:\src\visionlink_app (made with "flutter create").
+
+1. Copy pubspec.yaml
+   from:  this folder\pubspec.yaml
+   to:    C:\src\visionlink_app\pubspec.yaml        (replace)
+
+2. Copy the lib folder
+   Delete C:\src\visionlink_app\lib
+   Copy   this folder\lib   to   C:\src\visionlink_app\lib
+
+   It must contain:
+     lib\main.dart
+     lib\protocol.dart
+     lib\translator.dart
+     lib\visionlink_link.dart
+     lib\app_state.dart
+     lib\theme.dart
+     lib\widgets.dart
+     lib\screens\main_shell.dart
+     lib\screens\live_screen.dart
+     lib\screens\translate_screen.dart
+     lib\screens\camera_screen.dart
+     lib\screens\history_screen.dart
+     lib\screens\glasses_screen.dart
+     lib\screens\settings_screen.dart
+
+3. Copy the Android manifest
+   from:  this folder\android_setup\AndroidManifest.xml
+   to:    C:\src\visionlink_app\android\app\src\main\AndroidManifest.xml   (replace)
+
+4. Set the minimum Android version
+   Open C:\src\visionlink_app\android\app\build.gradle.kts in Notepad
+   Change the line   minSdk = flutter.minSdkVersion
+   to                minSdk = 24
+   (If your project has build.gradle instead, change  minSdkVersion ...  to  minSdkVersion 24)
+
+5. Clean build and run (in PowerShell):
+   cd C:\src\visionlink_app
+   flutter clean
+   flutter pub get
+   flutter run
+
+6. On the phone, allow every permission the app asks for
+   (Nearby devices, Location).

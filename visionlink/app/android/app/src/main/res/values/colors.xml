@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same colour as the intro animation background, so launch has no white flash. -->
+    <color name="vl_launch">#FF01040B</color>
+</resources>

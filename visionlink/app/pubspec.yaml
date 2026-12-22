@@ -1,0 +1,42 @@
+name: visionlink_app
+description: Android companion app for the VisionLink smart glasses.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_blue_plus: ^1.35.5
+  permission_handler: ^11.3.1
+  wifi_iot: ^0.3.19
+  flutter_mjpeg: ^2.0.4
+  http: ^0.13.6 # flutter_mjpeg 2.0.4 (latest) requires http <1.0.0
+  google_mlkit_text_recognition: ^0.14.0
+  google_mlkit_translation: ^0.12.0
+  image_picker: ^1.1.2
+  shared_preferences: ^2.3.2
+  google_fonts: ^4.0.4
+  camera: ^0.11.2+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    # FSL A-Z alphabet learned from the Capstone Collated photos (tool/export_fsl_dataset.py).
+    - assets/fsl_alphabet.json
+    # Filipino words + English meanings from the Capstone fsl_dictionary.py (tool/export_fsl_words.py).
+    - assets/fsl_words.json
+    # One photo per letter from the Capstone Collated set, for learning to sign (Live tab > cap).
+    - assets/fsl_learn/
+  # Exo 2 (OFL, assets/fonts/OFL.txt) for the VisionLink wordmark in the intro.
+  fonts:
+    - family: Exo2
+      fonts:
+        - asset: assets/fonts/Exo2.ttf

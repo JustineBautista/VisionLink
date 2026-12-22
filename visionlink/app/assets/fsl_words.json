@@ -1,0 +1,358 @@
+{
+ "source": "Capstone VisionLink fsl_dictionary.py",
+ "words": [
+  {
+   "fil": "KAMUSTA",
+   "eng": "Hello",
+   "cat": "greeting"
+  },
+  {
+   "fil": "PAALAM",
+   "eng": "Goodbye",
+   "cat": "greeting"
+  },
+  {
+   "fil": "SALAMAT",
+   "eng": "Thank you",
+   "cat": "greeting"
+  },
+  {
+   "fil": "PAKIUSAP",
+   "eng": "Please",
+   "cat": "greeting"
+  },
+  {
+   "fil": "PATAWAD",
+   "eng": "Sorry",
+   "cat": "greeting"
+  },
+  {
+   "fil": "OO",
+   "eng": "Yes",
+   "cat": "response"
+  },
+  {
+   "fil": "HINDI",
+   "eng": "No",
+   "cat": "response"
+  },
+  {
+   "fil": "TULONG",
+   "eng": "Help",
+   "cat": "request"
+  },
+  {
+   "fil": "MAHAL KITA",
+   "eng": "I love you",
+   "cat": "expression"
+  },
+  {
+   "fil": "GUTOM",
+   "eng": "Hungry",
+   "cat": "state"
+  },
+  {
+   "fil": "UHAW",
+   "eng": "Thirsty",
+   "cat": "state"
+  },
+  {
+   "fil": "PANGALAN",
+   "eng": "Name",
+   "cat": "question"
+  },
+  {
+   "fil": "ISA",
+   "eng": "One",
+   "cat": "number"
+  },
+  {
+   "fil": "DALAWA",
+   "eng": "Two",
+   "cat": "number"
+  },
+  {
+   "fil": "TATLO",
+   "eng": "Three",
+   "cat": "number"
+  },
+  {
+   "fil": "APAT",
+   "eng": "Four",
+   "cat": "number"
+  },
+  {
+   "fil": "LIMA",
+   "eng": "Five",
+   "cat": "number"
+  },
+  {
+   "fil": "ANIM",
+   "eng": "Six",
+   "cat": "number"
+  },
+  {
+   "fil": "PITO",
+   "eng": "Seven",
+   "cat": "number"
+  },
+  {
+   "fil": "WALO",
+   "eng": "Eight",
+   "cat": "number"
+  },
+  {
+   "fil": "SIYAM",
+   "eng": "Nine",
+   "cat": "number"
+  },
+  {
+   "fil": "SAMPU",
+   "eng": "Ten",
+   "cat": "number"
+  },
+  {
+   "fil": "MABUTI",
+   "eng": "Fine / good",
+   "cat": "response"
+  },
+  {
+   "fil": "MASAMA",
+   "eng": "Bad",
+   "cat": "response"
+  },
+  {
+   "fil": "ANO",
+   "eng": "What",
+   "cat": "question"
+  },
+  {
+   "fil": "SINO",
+   "eng": "Who",
+   "cat": "question"
+  },
+  {
+   "fil": "SAAN",
+   "eng": "Where",
+   "cat": "question"
+  },
+  {
+   "fil": "KAILAN",
+   "eng": "When",
+   "cat": "question"
+  },
+  {
+   "fil": "BAKIT",
+   "eng": "Why",
+   "cat": "question"
+  },
+  {
+   "fil": "PAANO",
+   "eng": "How",
+   "cat": "question"
+  },
+  {
+   "fil": "PAMILYA",
+   "eng": "Family",
+   "cat": "family"
+  },
+  {
+   "fil": "NANAY",
+   "eng": "Mother",
+   "cat": "family"
+  },
+  {
+   "fil": "TATAY",
+   "eng": "Father",
+   "cat": "family"
+  },
+  {
+   "fil": "KUYA",
+   "eng": "Older brother",
+   "cat": "family"
+  },
+  {
+   "fil": "ATE",
+   "eng": "Older sister",
+   "cat": "family"
+  },
+  {
+   "fil": "ANAK",
+   "eng": "Child",
+   "cat": "family"
+  },
+  {
+   "fil": "BAHAY",
+   "eng": "House",
+   "cat": "place"
+  },
+  {
+   "fil": "PAARALAN",
+   "eng": "School",
+   "cat": "place"
+  },
+  {
+   "fil": "TUBIG",
+   "eng": "Water",
+   "cat": "object"
+  },
+  {
+   "fil": "KAIN",
+   "eng": "Eat",
+   "cat": "action"
+  },
+  {
+   "fil": "INOM",
+   "eng": "Drink",
+   "cat": "action"
+  },
+  {
+   "fil": "TAKBO",
+   "eng": "Run",
+   "cat": "action"
+  },
+  {
+   "fil": "MAGANDANG UMAGA",
+   "eng": "Good morning",
+   "cat": "greeting"
+  },
+  {
+   "fil": "MAGANDANG HAPON",
+   "eng": "Good afternoon",
+   "cat": "greeting"
+  },
+  {
+   "fil": "MAGANDANG GABI",
+   "eng": "Good evening",
+   "cat": "greeting"
+  },
+  {
+   "fil": "ILAN",
+   "eng": "How many",
+   "cat": "question"
+  },
+  {
+   "fil": "GAANO",
+   "eng": "How much / how (degree)",
+   "cat": "question"
+  },
+  {
+   "fil": "PWEDE BA",
+   "eng": "Is it okay / may I",
+   "cat": "question"
+  },
+  {
+   "fil": "SIGURADO KA BA",
+   "eng": "Are you sure",
+   "cat": "question"
+  },
+  {
+   "fil": "TOTOO BA",
+   "eng": "Is it true",
+   "cat": "question"
+  },
+  {
+   "fil": "KAIBIGAN",
+   "eng": "Friend",
+   "cat": "socializing"
+  },
+  {
+   "fil": "TARA",
+   "eng": "Let's go / come on",
+   "cat": "socializing"
+  },
+  {
+   "fil": "SIGE",
+   "eng": "Okay / sure / go ahead",
+   "cat": "socializing"
+  },
+  {
+   "fil": "INGAT",
+   "eng": "Take care",
+   "cat": "socializing"
+  },
+  {
+   "fil": "KUMUSTA KA NA",
+   "eng": "How have you been",
+   "cat": "socializing"
+  },
+  {
+   "fil": "CHISMIS",
+   "eng": "Gossip",
+   "cat": "socializing"
+  },
+  {
+   "fil": "MAG-USAP TAYO",
+   "eng": "Let's talk",
+   "cat": "socializing"
+  },
+  {
+   "fil": "SAMA-SAMA",
+   "eng": "Together / let's join",
+   "cat": "socializing"
+  },
+  {
+   "fil": "BATI",
+   "eng": "Greet / reconcile",
+   "cat": "socializing"
+  },
+  {
+   "fil": "PAKILALA MO NGA",
+   "eng": "Please introduce",
+   "cat": "socializing"
+  },
+  {
+   "fil": "BAKLA",
+   "eng": "Gay / effeminate man (umbrella term; reclaim-in-progress, context-dependent)",
+   "cat": "identity_orientation"
+  },
+  {
+   "fil": "BADING",
+   "eng": "Gay man (more modern/neutral than bakla)",
+   "cat": "identity_orientation"
+  },
+  {
+   "fil": "TOMBOY",
+   "eng": "Lesbian / masculine-presenting woman",
+   "cat": "identity_orientation"
+  },
+  {
+   "fil": "BINABAE",
+   "eng": "Transgender woman / feminine-presenting (sensitive; context-dependent)",
+   "cat": "identity_orientation"
+  },
+  {
+   "fil": "BINALAKI",
+   "eng": "Masculine-presenting woman / lesbian (sensitive; context-dependent)",
+   "cat": "identity_orientation"
+  },
+  {
+   "fil": "LGBTQ",
+   "eng": "LGBTQ (English initialism, used as-is in Filipino)",
+   "cat": "identity_orientation"
+  },
+  {
+   "fil": "SOGIE",
+   "eng": "Sexual Orientation and Gender Identity/Expression",
+   "cat": "identity_orientation"
+  },
+  {
+   "fil": "KASARIAN",
+   "eng": "Gender / sex",
+   "cat": "identity_orientation"
+  }
+ ],
+ "confusions": {
+  "RU": 0.0312,
+  "PQ": 0.0274,
+  "UR": 0.0199,
+  "SN": 0.0234,
+  "QN": 0.0189,
+  "XO": 0.0125,
+  "UV": 0.0114,
+  "VU": 0.0123,
+  "MT": 0.0123,
+  "NS": 0.0121,
+  "SM": 0.0117
+ }
+}
